@@ -1,0 +1,255 @@
+
+.open-sans-normal {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+.intro {
+    font-size: 32px;
+    font-weight: bold;
+    margin-left: 20px;
+    color: white;
+    
+}
+nav li a {
+    text-decoration: none;
+    color: white;
+}
+nav ul li {
+    list-style: none;
+    margin-right: 51px;
+    margin-top: 20px;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: orange;
+    border-radius: 5px;
+}
+nav ul {
+    display: flex;
+    
+}
+.primary-button {
+    border-radius: 5px;
+    padding: 18px 30px 18px 30px;
+    color: orange;
+    font-weight: bold;
+    border: none;
+    margin-right: 20px;
+}
+
+.quote {
+    font-size: 28px;
+    font-weight: bold;
+    color: #181818;
+}
+.authour {
+   font-size: 18px;
+   font-weight: 600px;
+   color: #757575; 
+   margin-left: 355px;
+}
+.starting {
+    display: flex;
+    gap: 200px;
+    margin: 200px 0px 200px 0px;
+    
+}
+.inside {
+    margin-left: 120px;
+    background-color: bisque;
+    padding: 18px;
+    border-radius: 5px;
+}
+.inside2 {
+    margin-right: 120px;
+    
+}
+.img1 {
+    height: 300px;
+    width: 500px;
+}
+.second-part {
+    text-align: center;
+    background-color: orange;
+    padding: 10px;
+    border-radius: 20px;
+    margin-bottom: 130px;
+}
+.here {
+    font-size: 32px;
+    color: white;
+    font-weight: bold;
+}
+.des {
+    font-size: 28px;
+    font-weight:bold;
+    color: #181818;
+}
+.des1 {
+    
+}
+.third-part {
+    display: flex;
+    gap: 200px;
+    margin-bottom: 130px;
+}
+.img2 {
+    margin-left: 130px;
+}
+.img3{
+    margin-top: 50px;
+    margin-right: 130px;
+    background-color: antiquewhite;
+    padding: 10px 10px 0px 10px;
+    border-radius: 5px;
+}
+.fourth-part{
+    background-color: orange;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    margin-bottom: 130px;
+}
+.f1 {
+    margin-left: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+    margin-top: 5px;
+}
+.b1{
+        border-radius: 5px;
+    padding: 18px 70px 18px 70px;
+    color: orange;
+    font-weight: bold;
+    border: none;
+    margin-right: 20px;
+}
+.cat {
+    font-size: 28px;
+    color: white;
+    font-weight: 800px;
+    padding-bottom: 15px;
+    padding-top: 15px;
+}
+.fifth-part {
+    text-align: center;
+    margin-bottom: 130px;
+   background-color: orange;
+   margin-left: 600px;
+   margin-right: 600px;
+   border-radius: 15px;
+}
+.book-img {
+    height: 300px;
+    width: 300px;
+}
+.book-cat{
+    font-size: 28px;
+    font-weight: bolder;
+    color: #181818;
+}
+.sixth-part {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 70px;
+}
+.box-con{
+    border: 2px solid #757575;
+    border-radius: 5px;
+    padding: 5px;
+}
+.seventh-part {
+    margin-top: 130px;
+    display: flex;
+    justify-content: space-between;
+    gap: 200px;
+    margin-left: 100px;
+    margin-right: 100px;
+    margin-bottom: 130px;
+}
+.sale-img{
+    margin-top: 70px;
+}
+.sale {
+    font-size: 100px;
+    font-weight: bolder;
+    color: red;
+}
+.sale1{
+    font-size: 28px;
+    font-weight: bold;
+    color: red;
+    margin-top: -100px;
+    
+}
+.sale2 {
+    margin: 0px 100px 0px 100px;
+    margin-top: 80px;
+    border: 10px solid tomato;
+    padding-left: 40px;
+    border-radius: 360px;
+}
+.sale3 {
+      font-size: 28px;
+    font-weight: bold;
+    color: red;
+    margin-top: -25px;
+}
+.connect{
+    font-size: 28px;
+    font-weight: bold;
+
+}
+.sm {
+    height: 24px;
+    width: 24px;
+}
+.foot1 {
+    font-size: 35px;
+    font-weight: bold;
+    color: #181818;
+}
+.b101 {
+     background-color: #FD6E0A;
+    color: white;
+    border-radius: 5px;
+    height: 64px;
+    width: 224px;
+    font-size: 20px;
+    border-color: #FD6E0A;
+    font-weight: bold;
+    padding: 18px 35px 19px 36px;
+    border: none; 
+}
+.foot6 {
+    padding: 18px 349px 18px 30px;
+    border-radius: 5px;
+    border: none;
+    color: #757575;
+    font-size: 16px;
+}
+.foot7 {
+    padding: 18px 349px 134px 30px;
+    border: none;
+    border-radius: 5px;
+    color: #757575;
+    font-size: 18px;
+    margin-right: 20px;
+}
+.ft {
+    display: flex;
+    justify-content: space-between;
+    border-radius: 5px;
+    margin-bottom: 130px;
+    background-color: bisque;
+}
+.ft1 {
+    margin-left: 30px;
+}
